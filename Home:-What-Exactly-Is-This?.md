@@ -1,0 +1,5 @@
+Welcome to the Library-Of-Many-Things wiki!
+
+This will eventually become the homespace for the development of this app and any associated api links, code etc. The end product: a personalised library app that encompasses multiple multimedia options from my collection, allowing me to search for items I have and don't have based on ISBNs, covers, names, authors, and publishers; provide recommendations for future content based on previously saved content; tell me where I have certain objects (my library room is small ok); provide share capability for content (e.g. maybe a friend wants to read the book?); provide a cataloging system to keep track of books I've lent to friends and books that need repair; provide a catalog for my own works and provide progress reports for each (this will be based on a private datastore I'm yet to create); a scanner to import new information to the system (and eventually build my own api of my own content with it); and finally, send alerts whenever new or interesting content is released. It's like if someone gave goodreads some drugs and made it beefy. 
+
+Eventually I'd like to be able to release this as an app to the public. 
