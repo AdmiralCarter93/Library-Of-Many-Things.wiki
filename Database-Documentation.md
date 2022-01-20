@@ -90,7 +90,7 @@
 * "director" = who directed the film. If multiple authors, list as Combined. If none, list as Anonymous. Format is always (Surname, First Name)
 * "datePublished" = when was the film released
 * "runtime" = how long the film goes for. If multiple parts exist, list as combined runtime 
-* location = where is this item being stored. Selections include: Study, Sunroom, Bedroom
+* location = where is this item being stored. Selections include: Study, Sunroom, Bedroom, Living Room
 * status = Selections include: Watched, Unwatched, To Donate, To Keep, On Loan
 * itemType = what kind of item is this? Selections include: DVD, Blu-Ray, VCD, Digital, VCR
 * comments = additional comments about the item
