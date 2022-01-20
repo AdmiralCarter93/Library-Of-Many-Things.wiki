@@ -81,28 +81,28 @@
 * itemType = what kind of item is this? Selections include: Fiction, Non-Fiction, Reference
 * comments = additional comments about the item
 
-##LibraryMovieArray 
-*"id" = line number/entry number
-*"Barcode#" = number on the barcode. Unique identifier for item 
-*"genre" = genre of the movie. Selections include: Fantasy, Young Adult, Adventure, Classics, Horror, Mystery, Drama, Chick-Lit, Plays, Poetry, Romance, Sci-Fi, Children's
-*"publisher" = who produced the film, what studio or person 
+## LibraryMovieArray 
+* "id" = line number/entry number
+* "Barcode#" = number on the barcode. Unique identifier for item 
+* "genre" = genre of the movie. Selections include: Fantasy, Young Adult, Adventure, Classics, Horror, Mystery, Drama, Chick-Lit, Plays, Poetry, Romance, Sci-Fi, Children's
+* "publisher" = who produced the film, what studio or person 
 *"title" = title of the movie, including series name and number 
-*"director" = who directed the film. If multiple authors, list as Combined. If none, list as Anonymous. Format is always (Surname, First Name)
-*"datePublished" = when was the film released
-*"runtime" = how long the film goes for. If multiple parts exist, list as combined runtime 
+* "director" = who directed the film. If multiple authors, list as Combined. If none, list as Anonymous. Format is always (Surname, First Name)
+* "datePublished" = when was the film released
+* "runtime" = how long the film goes for. If multiple parts exist, list as combined runtime 
 * location = where is this item being stored. Selections include: Study, Sunroom, Bedroom
 * status = Selections include: Watched, Unwatched, To Donate, To Keep, On Loan
 * itemType = what kind of item is this? Selections include: DVD, Blu-Ray, VCD, Digital, VCR
 * comments = additional comments about the item
 
-##LibraryGameArray 
-*"id" = line number/entry number
-*"Barcode#" = number on the barcode. Unique identifier for item 
-*"genre" = genre of the game. Selections include: Fantasy, Adventure, Horror, Sci-Fi, Mystery, Puzzle
-*"publisher" = who produced the game, what studio or person 
-*"title" = title of the game, including series name and number 
-*"studio" = who made the game. If multiple authors, list as Combined. If none, list as Anonymous. Format is always (Surname, First Name)
-*"datePublished" = when was the game released 
+## LibraryGameArray 
+* "id" = line number/entry number
+* "Barcode#" = number on the barcode. Unique identifier for item 
+* "genre" = genre of the game. Selections include: Fantasy, Adventure, Horror, Sci-Fi, Mystery, Puzzle
+* "publisher" = who produced the game, what studio or person 
+* "title" = title of the game, including series name and number 
+* "studio" = who made the game. If multiple authors, list as Combined. If none, list as Anonymous. Format is always (Surname, First Name)
+* "datePublished" = when was the game released 
 * location = where is this item being stored. Selections include: Study, Sunroom, Bedroom, Living Room
 * status = Selections include: Played, Unplayed, To Donate, To Keep, On Loan
 * itemType = what kind of item is this? Selections include: Xbox, Xbox360, Xbox One, Xbox X, PS1, PS2, PS3, PS4, digital, DS, 3DS, PC
